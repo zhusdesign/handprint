@@ -1,0 +1,20 @@
+# uni-app / HBuilderX
+node_modules/
+unpackage/
+.hbuilderx/
+*.apk
+*.keystore
+*.jks
+
+# Python / Django
+__pycache__/
+*.pyc
+venv/
+.venv/
+db.sqlite3
+server/generated_excel_files/
+
+# Secrets
+.env
+
+.DS_Store
